@@ -1,0 +1,95 @@
+﻿<Window x:Class="WorkshopsRegistration.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WorkshopsRegistration"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800"
+        Loaded="Window_Loaded">
+
+  <!--Starts here-->
+  <DockPanel Margin="16" LastChildFill="True">
+    <Border DockPanel.Dock="Top" Padding="0,0,0,14">
+      <StackPanel>
+      </StackPanel>
+    </Border>
+
+    <Border DockPanel.Dock="Bottom" Padding="0,14,0,0">
+      <Grid>
+      </Grid>
+    </Border>
+
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="2*" />
+        <RowDefinition Height="14" />
+        <RowDefinition Height="1.35*" />
+      </Grid.RowDefinitions>
+
+      <DockPanel Grid.Row="0">
+        <GroupBox Header="Student registration" DockPanel.Dock="Right" Padding="10">
+          <StackPanel>
+            <Label Content="Student name" Height="23" VerticalContentAlignment="Center"/>
+            <TextBox Name="txtboxStudentName" TextWrapping="Wrap" Text="TextBox" Width="120"/>
+
+            <GroupBox Header="Participation type">
+              <RadioButton Content="RadioButton" HorizontalAlignment="Left"/>
+              <RadioButton Content="Rutto" HorizontalAlignment="Left"/>
+            </GroupBox>
+          </StackPanel>
+        </GroupBox>
+
+        <!--Workshop Selection-->
+        <GroupBox Header="Workshop selection" Padding="10">
+          <DockPanel>
+            <!--Select Workshop Header-->
+            <Label Content="Select workshop" DockPanel.Dock="Top" HorizontalContentAlignment="Center"/>
+
+            <!--Select Workshop Combobox-->
+            <ComboBox Name="cmbWorkshops" DockPanel.Dock="Top" SelectionChanged="CmbWorkshops_SelectionChanged" />
+
+            <!--Selected Workshop Grid-->
+            <Grid DockPanel.Dock="Top">
+              <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+              </Grid.RowDefinitions>
+
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+              </Grid.ColumnDefinitions>
+
+              <!--Ignore (Heads of Properties)-->
+              <Label Content="Category:" Grid.Row="0" Grid.Column="0" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" FontWeight="Bold"/>
+              <Label Content="Price:" Grid.Row="1" Grid.Column="0" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" FontWeight="Bold"/>
+              <Label Content="Duration:" Grid.Row="0" Grid.Column="2" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" FontWeight="Bold"/>
+              <Label Content="Remaining:" Grid.Row="1" Grid.Column="2" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" FontWeight="Bold"/>
+
+              <!--Editable things of the Headers-->
+              <Label Name="lblCategory" Content="Media" Grid.Row="0" Grid.Column="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+              <Label Name="lblPrice" Content="10$" Grid.Row="1" Grid.Column="1" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+              <Label Name="lblDuration" Content="75 min" Grid.Row="0" Grid.Column="3" HorizontalContentAlignment="Left" VerticalContentAlignment="Center"/>
+              <Label Name="lblRemaining" Content="12" Grid.Row="1" Grid.Column="3" HorizontalContentAlignment="left" VerticalContentAlignment="Center"/>
+            </Grid>
+
+            <!--DataGrid of Workshops-->
+            <DataGrid Name="dgrWorkshops" DockPanel.Dock="Bottom">
+              
+            </DataGrid>
+          </DockPanel>
+        </GroupBox>
+
+      </DockPanel>
+
+      <GroupBox Header="Overview" Grid.Row="2" Padding="10">
+        <Grid>
+        </Grid>
+      </GroupBox>
+
+    </Grid>
+  </DockPanel>
+</Window>
