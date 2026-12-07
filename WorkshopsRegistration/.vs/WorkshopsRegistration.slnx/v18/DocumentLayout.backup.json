@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|c:\\users\\hannes\\onedrive - htl-grieskirchen.at\\3m\\mgin_prog\\workshopsregistration\\workshopsregistration\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|solutionrelative:workshopsregistration\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|c:\\users\\hannes\\onedrive - htl-grieskirchen.at\\3m\\mgin_prog\\workshopsregistration\\workshopsregistration\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|solutionrelative:workshopsregistration\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|c:\\users\\hannes\\onedrive - htl-grieskirchen.at\\3m\\mgin_prog\\workshopsregistration\\workshopsregistration\\workshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|solutionrelative:workshopsregistration\\workshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|c:\\users\\hannes\\onedrive - htl-grieskirchen.at\\3m\\mgin_prog\\workshopsregistration\\workshopsregistration\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|solutionrelative:workshopsregistration\\registration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|c:\\users\\hannes\\onedrive - htl-grieskirchen.at\\3m\\mgin_prog\\workshopsregistration\\workshopsregistration\\csv\\156a_workshops.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B81A8DBA-7407-F3BD-DBF3-3730E4090F97}|WorkshopsRegistration\\WorkshopsRegistration.csproj|solutionrelative:workshopsregistration\\csv\\156a_workshops.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "156a_workshops.csv",
+              "DocumentMoniker": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\csv\\156a_workshops.csv",
+              "RelativeDocumentMoniker": "WorkshopsRegistration\\csv\\156a_workshops.csv",
+              "ToolTip": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\csv\\156a_workshops.csv",
+              "RelativeToolTip": "WorkshopsRegistration\\csv\\156a_workshops.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-11-18T15:36:40.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Registration.cs",
+              "DocumentMoniker": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\Registration.cs",
+              "RelativeDocumentMoniker": "WorkshopsRegistration\\Registration.cs",
+              "ToolTip": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\Registration.cs",
+              "RelativeToolTip": "WorkshopsRegistration\\Registration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T14:55:51.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Workshop.cs",
+              "DocumentMoniker": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\Workshop.cs",
+              "RelativeDocumentMoniker": "WorkshopsRegistration\\Workshop.cs",
+              "ToolTip": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\Workshop.cs",
+              "RelativeToolTip": "WorkshopsRegistration\\Workshop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T14:47:43.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WorkshopsRegistration\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WorkshopsRegistration\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswIQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T14:44:43.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WorkshopsRegistration\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Hannes\\OneDrive - htl-grieskirchen.at\\3M\\MGIN_PROG\\WorkshopsRegistration\\WorkshopsRegistration\\MainWindow.xaml",
+              "RelativeToolTip": "WorkshopsRegistration\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T15:37:26.349Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

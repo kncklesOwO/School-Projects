@@ -1,0 +1,29 @@
+﻿using System.IO;
+using System.Windows;
+namespace WorkshopsRegistration;
+public partial class MainWindow : Window
+{
+  private readonly List<Workshop> _workshops = [];
+  private Workshop _selectedWorkshop;
+  public MainWindow() => InitializeComponent();
+  private void Window_Loaded(object sender, RoutedEventArgs e)
+  {
+    dgrWorkshops.CanUserAddRows = false;
+    string[] lines = File.ReadAllLines(@"csv\156a_workshops.csv");
+    for(int i = 1; i < lines.Length; i++)
+    {
+      _workshops.Add(Workshop.Parse(lines[i]));
+    }
+    dgrWorkshops.ItemsSource = _workshops;
+
+    cmbWorkshops.ItemsSource = _workshops;
+    cmbWorkshops.DisplayMemberPath = "Title";
+
+  }
+
+  private void CmbWorkshops_SelectionChanged(object sender, System.Windows.Controls.SelectionChangedEventArgs e)
+  {
+    _selectedWorkshop = (Workshop)cmbWorkshops.SelectedItem;
+    lblCategory = _selectedWorkshop.Category;
+  }
+}
