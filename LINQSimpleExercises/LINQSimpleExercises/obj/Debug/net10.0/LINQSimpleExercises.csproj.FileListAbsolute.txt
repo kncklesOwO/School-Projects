@@ -1,0 +1,15 @@
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\bin\Debug\net10.0\LINQSimpleExercises.exe
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\bin\Debug\net10.0\LINQSimpleExercises.deps.json
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\bin\Debug\net10.0\LINQSimpleExercises.runtimeconfig.json
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\bin\Debug\net10.0\LINQSimpleExercises.dll
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\bin\Debug\net10.0\LINQSimpleExercises.pdb
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.AssemblyInfoInputs.cache
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.AssemblyInfo.cs
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.csproj.CoreCompileInputs.cache
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.dll
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\refint\LINQSimpleExercises.dll
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.pdb
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.genruntimeconfig.cache
+C:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\ref\LINQSimpleExercises.dll
+c:\Users\shymo\OneDrive - htl-grieskirchen.at\3M\MGIN_PROG\LINQSimpleExercises\LINQSimpleExercises\obj\Debug\net10.0\LINQSimpleExercises.sourcelink.json
