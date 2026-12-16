@@ -157,12 +157,12 @@ foreach (string city in cities)
 var reversedorderednumbers = numbers.Order().Reverse();
 var reversedordereddescendingnumbers = numbers.OrderDescending().Reverse();
 Console.WriteLine("Ascending:");
-foreach (var number in reversedorderednumbers)
+foreach (int number in reversedorderednumbers)
 {
   Console.WriteLine(number);
 }
 Console.WriteLine("Descending:");
-foreach (var number in reversedordereddescendingnumbers)
+foreach (int number in reversedordereddescendingnumbers)
 {
   Console.WriteLine(number);
 }
@@ -204,6 +204,74 @@ Console.WriteLine($"All Students Ages sum: {students.Sum(x => x.Age)}");
 Console.WriteLine($"Average Age of Students: {students.Average(x => x.Age)}");
 Console.WriteLine($"How many Students have 1 or 2 Grade: " +
   $"{students.Count(x => x.Grade is 2 or 1)}");
-Console.WriteLine($"Ältester in 4ABHIT: {students
-        .Where(x => x.Class == "4ABHIT")
-        .Max(x => x.Age)}");
+Console.WriteLine($"Ältester in 4ABHIT: {students.Max(x => x.Age)}");
+
+// 2.6 Evaluating Entire Collections
+// 2.6.1 All
+Console.WriteLine($"All numbers in numbers are positive: {numbers.TrueForAll(x => x > 0)}");
+Console.WriteLine(
+    $"All Students in 4AHIT passed: " +
+    $"{students.Where(x => x.Class == "4AHIT").All(x => x.Grade <= 4)}"
+);
+
+// 2.6.2 Any
+Console.WriteLine($"numbers contains atleast one number greater than 95: {numbers.Any(x => x > 95)}");
+Console.WriteLine($"At least one Student in 3BHIT failed: {students.Where(x => x.Class == "3BHIT")
+  .Any(x => x.Grade == 5)}");
+
+// 2.7 Changing Collection Types
+// 2.7.1 ToList, ToArray
+var allevennumbers = numbers.Where(x => (x % 2) == 0).ToList();
+Console.Write("All even numbers: ");
+foreach(int i  in allevennumbers)
+{
+  Console.Write($"{i} ");
+}
+
+Console.WriteLine();
+
+string[] studentnames4AHIT = students.Where(x => x.Class == "4AHIT").Select(x => x.Name).ToArray();
+Console.Write("All students names 4AHIT: ");
+foreach (string i in studentnames4AHIT)
+{
+  Console.Write($"{i}, ");
+}
+
+// 2.8 Dictionaries and Grouping
+// 2.8.1 GroupBy
+students
+    .GroupBy(x => x.Class)
+    .ToList()
+    .ForEach(g =>
+    {
+      Console.WriteLine($"\nKlasse: {g.Key}");
+
+      g.ToList().ForEach(x => Console.WriteLine(x.Name));
+    });
+
+numbers
+  .GroupBy(x => (x % 2) == 0)
+  .ToList()
+  .ForEach(g =>
+  {
+    Console.WriteLine($"Gerade Zahlen: {g.Key}");
+
+    g.ToList().ForEach(x => Console.WriteLine(x));
+  });
+
+// 2.8.2 ToDictionary
+var studentsIdName = students.ToDictionary(x => x.Id, x => x.Name);
+studentsIdName.TryGetValue(7, out string? nameid7);
+Console.WriteLine($"Student with id 7: {nameid7}");
+
+var studentsIdStudent = students.ToDictionary(x => x.Id, x => new
+{
+  x.Name,
+  x.Id,
+  x.Age,
+  x.Class,
+  x.Grade,
+});
+studentsIdStudent.TryGetValue(12, out var studentid12);
+Console.WriteLine($"Student with id 12: Name: {studentid12?.Name}, Id: {studentid12?.Id}, " +
+  $"Age: {studentid12?.Age}, Class: {studentid12?.Class}, Grade: {studentid12?.Grade}");
